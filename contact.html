@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Contact</title>
+    <style>
+
+        .box{ 
+            height: auto;
+            width: 90%;
+            max-width: 400px;
+            border: 2px solid rgb(0, 0, 0);
+            flex-basis: 100px;
+            display: block;
+            margin: 150px auto;
+            border-radius: 10px;
+            padding: 10px;
+            background: #f2f5f7;
+            
+                box-shadow:black blue         
+        }
+        h1{
+            margin: 10px;
+        }
+        .f{
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            font-size: larger;
+        }
+         input {
+            width: 250px;
+            padding: 10px;
+            
+        }
+
+        button {
+            padding: 10px;
+            background-color: blue;
+            border-radius: 10px;
+        }
+        label{
+            font-size: larger;
+        }
+       nav{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+        height: 80px;
+
+       }
+       nav a {
+        text-decoration: none;
+        font-size: 25px;
+        color: black;
+        }
+        nav a:hover {
+            color: blue;
+        }
+    </style>
+</head>
+<body>
+<img style="margin-right:35%; border-radius: 10px" src="https://xtremexmartialarts.com/cdn/shop/files/download211-ezgif.com-resize_3ea48a68-ee98-449f-9b99-833fb144a8d3.gif?v=1774595906&width=80">
+<nav><a href="home.html">Home</a> 
+<a href="about.html">About</a>  
+<a href="product.html" >Product</a> 
+<a href="contact.html">Contact</a>  
+</nav>
+
+<div class="box"><h1 align="center">Contact</h1> 
+<form class="f">
+    <label for="">Name</label>
+    <input type="text" placeholder="Enter your name">
+    <label for="">Email</label>
+    <input type="email" placeholder="Enter your Email">
+    <label for="">Phone No</label>
+    <input type="text" placeholder="Enter your Phone no">
+    <button >Submit</button>
+</form>
+</div>
+
+
+</body>
+</html>
